@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  .palette-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(285px,1fr)); gap:14px; width:100%; }
+  .palette { border:1px solid var(--border); border-radius:14px; padding:14px; background:var(--card); color:var(--foreground); }
+  .palette-head { display:flex; justify-content:space-between; align-items:start; gap:10px; margin-bottom:10px; }
+  .palette h3 { margin:0; font-size:16px; }
+  .palette p { margin:4px 0 0; color:var(--muted-foreground); font-size:12px; line-height:1.4; }
+  .current { color:var(--accent); border:1px solid var(--accent); border-radius:999px; padding:3px 7px; font-size:10px; white-space:nowrap; }
+  .mock { background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:10px; padding:16px; min-height:160px; }
+  .eyebrow { color:var(--accent); font-size:9px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+  .mock h4 { margin:7px 0 12px; font-size:18px; line-height:1.15; }
+  .numbers { display:grid; grid-template-columns:1fr 24px 1fr; align-items:center; gap:5px; }
+  .number { font-size:28px; line-height:1; font-weight:800; }
+  .number small { display:block; color:var(--muted); font-size:8px; font-weight:500; margin-top:5px; line-height:1.25; }
+  .arrow { color:var(--accent); font-size:22px; text-align:center; }
+  .chips { display:flex; gap:6px; margin-top:14px; }
+  .chip { border-radius:999px; padding:4px 7px; font-size:8px; font-weight:700; }
+  .chip.a { color:var(--accent); background:var(--accent-soft); border:1px solid var(--accent); }
+  .chip.b { color:var(--secondary); background:var(--secondary-soft); border:1px solid var(--secondary); }
+  .swatches { display:flex; gap:6px; margin:10px 0; }
+  .swatch { width:28px; height:20px; border-radius:5px; border:1px solid rgba(128,128,128,.25); position:relative; }
+  .swatch:hover:after { content:attr(data-hex); position:absolute; left:0; bottom:24px; background:var(--card); color:var(--foreground); border:1px solid var(--border); border-radius:4px; padding:2px 4px; font-size:9px; z-index:5; }
+  .choose { width:100%; border:1px solid var(--line); background:var(--bg); color:var(--text); border-radius:8px; padding:8px 10px; cursor:pointer; font-weight:650; font-size:12px; }
+  .choose:hover { border-color:var(--accent); color:var(--accent); }
+  .note { color:var(--muted-foreground); font-size:11px; margin:0 0 12px; }
+</style>
+</head>
+<body>
+<p class="note">Each mockup uses the same content so the comparison is about color, contrast and character—not layout.</p>
+<div class="palette-grid">
+
+  <section class="palette" style="--bg:#0b1220;--surface:#111c2e;--text:#e6eef7;--muted:#9db0c3;--line:#2a3b4f;--accent:#2ed3bd;--accent-soft:#123f3d;--secondary:#b79ce8;--secondary-soft:#2d2547;">
+    <div class="palette-head"><div><h3>1. Midnight Teal</h3><p>Cool navy, crisp teal, violet secondary. The most technical and high-contrast option.</p></div></div>
+    <div class="mock"><div class="eyebrow">01 · Motivation</div><h4>The energy wall is structural</h4><div class="numbers"><div class="number">415<small>TWh · data centers in 2024</small></div><div class="arrow">→</div><div class="number">945<small>TWh projected for 2030</small></div></div><div class="chips"><span class="chip a">SNN · event-driven</span><span class="chip b">HDC · hypervectors</span></div></div>
+    <div class="swatches"><span class="swatch" data-hex="#0B1220" style="background:#0b1220"></span><span class="swatch" data-hex="#111C2E" style="background:#111c2e"></span><span class="swatch" data-hex="#E6EEF7" style="background:#e6eef7"></span><span class="swatch" data-hex="#2ED3BD" style="background:#2ed3bd"></span><span class="swatch" data-hex="#B79CE8" style="background:#b79ce8"></span></div>
+    <button class="choose" data-hermes-send="Apply the Midnight Teal palette to the Slidev deck.">Use Midnight Teal</button>
+  </section>
+
+  <section class="palette" style="--bg:#101417;--surface:#182024;--text:#e8f1f2;--muted:#9aafb3;--line:#2b3b40;--accent:#38bdf8;--accent-soft:#123449;--secondary:#2dd4bf;--secondary-soft:#123b38;">
+    <div class="palette-head"><div><h3>2. Graphite Cyan</h3><p>Neutral charcoal with cyan accents. Cleaner and less overtly blue than Midnight.</p></div><span class="current">Current</span></div>
+    <div class="mock"><div class="eyebrow">01 · Motivation</div><h4>The energy wall is structural</h4><div class="numbers"><div class="number">415<small>TWh · data centers in 2024</small></div><div class="arrow">→</div><div class="number">945<small>TWh projected for 2030</small></div></div><div class="chips"><span class="chip a">SNN · event-driven</span><span class="chip b">HDC · hypervectors</span></div></div>
+    <div class="swatches"><span class="swatch" data-hex="#101417" style="background:#101417"></span><span class="swatch" data-hex="#182024" style="background:#182024"></span><span class="swatch" data-hex="#E8F1F2" style="background:#e8f1f2"></span><span class="swatch" data-hex="#38BDF8" style="background:#38bdf8"></span><span class="swatch" data-hex="#2DD4BF" style="background:#2dd4bf"></span></div>
+    <button class="choose" data-hermes-send="Apply the Graphite Cyan palette to the Slidev deck.">Use Graphite Cyan</button>
+  </section>
+
+  <section class="palette" style="--bg:#0d0b1a;--surface:#18142b;--text:#eeeafb;--muted:#aca4c7;--line:#342b51;--accent:#a78bfa;--accent-soft:#2b2150;--secondary:#22d3ee;--secondary-soft:#103743;">
+    <div class="palette-head"><div><h3>3. Deep Indigo</h3><p>Violet-led and more expressive. Cyan keeps the technical diagrams distinct.</p></div></div>
+    <div class="mock"><div class="eyebrow">01 · Motivation</div><h4>The energy wall is structural</h4><div class="numbers"><div class="number">415<small>TWh · data centers in 2024</small></div><div class="arrow">→</div><div class="number">945<small>TWh projected for 2030</small></div></div><div class="chips"><span class="chip a">SNN · event-driven</span><span class="chip b">HDC · hypervectors</span></div></div>
+    <div class="swatches"><span class="swatch" data-hex="#0D0B1A" style="background:#0d0b1a"></span><span class="swatch" data-hex="#18142B" style="background:#18142b"></span><span class="swatch" data-hex="#EEEAFB" style="background:#eeeafb"></span><span class="swatch" data-hex="#A78BFA" style="background:#a78bfa"></span><span class="swatch" data-hex="#22D3EE" style="background:#22d3ee"></span></div>
+    <button class="choose" data-hermes-send="Apply the Deep Indigo palette to the Slidev deck.">Use Deep Indigo</button>
+  </section>
+
+  <section class="palette" style="--bg:#2e3440;--surface:#3b4252;--text:#eceff4;--muted:#b8c1ce;--line:#4c566a;--accent:#88c0d0;--accent-soft:#334b5c;--secondary:#b48ead;--secondary-soft:#49394f;">
+    <div class="palette-head"><div><h3>4. Nord</h3><p>A softer, established dark palette. Lower contrast and gentler on a projector.</p></div></div>
+    <div class="mock"><div class="eyebrow">01 · Motivation</div><h4>The energy wall is structural</h4><div class="numbers"><div class="number">415<small>TWh · data centers in 2024</small></div><div class="arrow">→</div><div class="number">945<small>TWh projected for 2030</small></div></div><div class="chips"><span class="chip a">SNN · event-driven</span><span class="chip b">HDC · hypervectors</span></div></div>
+    <div class="swatches"><span class="swatch" data-hex="#2E3440" style="background:#2e3440"></span><span class="swatch" data-hex="#3B4252" style="background:#3b4252"></span><span class="swatch" data-hex="#ECEFF4" style="background:#eceff4"></span><span class="swatch" data-hex="#88C0D0" style="background:#88c0d0"></span><span class="swatch" data-hex="#B48EAD" style="background:#b48ead"></span></div>
+    <button class="choose" data-hermes-send="Apply the Nord palette to the Slidev deck.">Use Nord</button>
+  </section>
+
+  <section class="palette" style="--bg:#161311;--surface:#231e1a;--text:#f3ede5;--muted:#b7aa9c;--line:#44392f;--accent:#f2a65a;--accent-soft:#49301c;--secondary:#5bc0be;--secondary-soft:#183b3b;">
+    <div class="palette-head"><div><h3>5. Warm Charcoal</h3><p>Warm amber with teal contrast. More editorial and less like a typical tech deck.</p></div></div>
+    <div class="mock"><div class="eyebrow">01 · Motivation</div><h4>The energy wall is structural</h4><div class="numbers"><div class="number">415<small>TWh · data centers in 2024</small></div><div class="arrow">→</div><div class="number">945<small>TWh projected for 2030</small></div></div><div class="chips"><span class="chip a">SNN · event-driven</span><span class="chip b">HDC · hypervectors</span></div></div>
+    <div class="swatches"><span class="swatch" data-hex="#161311" style="background:#161311"></span><span class="swatch" data-hex="#231E1A" style="background:#231e1a"></span><span class="swatch" data-hex="#F3EDE5" style="background:#f3ede5"></span><span class="swatch" data-hex="#F2A65A" style="background:#f2a65a"></span><span class="swatch" data-hex="#5BC0BE" style="background:#5bc0be"></span></div>
+    <button class="choose" data-hermes-send="Apply the Warm Charcoal palette to the Slidev deck.">Use Warm Charcoal</button>
+  </section>
+
+</div>
+</body>
+</html>

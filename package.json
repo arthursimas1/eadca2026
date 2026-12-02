@@ -1,0 +1,25 @@
+{
+  "name": "eadca-2026-bio-inspired-ai-networking",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build",
+    "build:pages": "slidev build --base /eadca2026/ --without-notes",
+    "export": "slidev export --format pdf"
+  },
+  "dependencies": {
+    "@slidev/cli": "patch:@slidev/cli@npm%3A53.1.0#~/.yarn/patches/@slidev-cli-npm-53.1.0-f0a803de81.patch",
+    "@slidev/theme-default": "0.25.0",
+    "postcss": "8.5.34",
+    "typescript": "6.0.3",
+    "vue": "3.5.46"
+  },
+  "devDependencies": {
+    "@iconify-json/carbon": "1.2.30",
+    "@iconify-json/ph": "1.2.2",
+    "playwright-chromium": "1.65.1"
+  },
+  "packageManager": "yarn@4.19.0"
+}
