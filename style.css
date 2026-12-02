@@ -149,3 +149,9 @@
 .appendix-grid { max-height: 380px; align-items: start !important; }
 .appendix-grid > div { max-height: 380px; overflow: hidden; }
 .appendix-grid .stack { max-height: 340px; overflow-y: auto; }
+
+/* Appendix A cards: compact styling so all three fit */
+.appendix-grid .card { padding: 10px 12px; }
+.appendix-grid .card h3 { font-size: 0.8rem; margin-bottom: 0.2rem; }
+.appendix-grid .card .small { font-size: 0.6rem; line-height: 1.25; }
+.appendix-grid .stack { gap: 6px; }
