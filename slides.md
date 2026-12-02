@@ -1,6 +1,6 @@
 ---
 theme: default
-title: Making Bio-Inspired AI Experimentally Accessible for Networking
+title: Making Bio-Inspired AI Experimentally Accessible for Networking and Beyond
 info: |
   EADCA 2026 presentation by Arthur J. Simas.
   Early-stage research platform for networking experiments with SNNs and HDC.
@@ -14,12 +14,12 @@ routerMode: hash
 
 <div class="cover-slide" style="position:absolute;inset:0;padding:58px 64px;">
   <div class="kicker">EADCA 2026 · DCA / FEEC / UNICAMP</div>
-  <h1>Making Bio-Inspired AI<br>Experimentally Accessible<br>for Networking</h1>
+  <h1>Making Bio-Inspired AI<br>Experimentally Accessible<br>for Networking and Beyond</h1>
   <p class="lead" style="margin-top:22px;max-width:700px;">An open path from network data to inspectable, modifiable and reproducible hardware experiments.</p>
   <div style="display:flex;align-items:end;justify-content:space-between;margin-top:38px;">
     <div>
       <p style="font-size:1.05rem;font-weight:700;">Arthur J. Simas</p>
-      <p class="muted" style="font-size:0.86rem;">with Christian E. Rothenberg</p>
+      <p class="muted" style="font-size:0.86rem;">Advisor: Christian E. Rothenberg</p>
       <p class="muted" style="font-size:0.76rem;margin-top:10px;">FAPESP · SMARTNESS</p>
     </div>
     <div class="door"></div>
@@ -358,7 +358,7 @@ Invite networking researchers to help define the first workloads and challenge t
 # Research organization
 
 <div class="two-col-wide">
-  <div class="figure-frame appendix-figure" style="flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center;">
+  <div class="figure-frame" style="flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center;">
     <img src="/images/research_organization.png" alt="Three-layer research organization" style="max-width: 100%; max-height: 380px; height: auto; object-fit: contain;">
   </div>
   <div style="flex: 1; min-width: 0;">
@@ -377,7 +377,7 @@ Invite networking researchers to help define the first workloads and challenge t
 
 # Selected sources
 
-<div class="two-col appendix-refs" style="margin-top:16px;">
+<div class="two-col" style="margin-top:16px;">
   <div class="card">
     <h3>Motivation and foundations</h3>
     <ul style="font-size: 0.68rem; line-height: 1.35;">
