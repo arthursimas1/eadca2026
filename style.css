@@ -140,7 +140,12 @@
 .figure-frame img { max-width: 100%; max-height: 355px; object-fit: contain; }
 
 /* Appendix A: constrain image height and let right column scroll if needed */
-.appendix-figure .figure-frame { max-height: 420px; overflow: hidden; }
-.appendix-figure .figure-frame img { max-height: 400px; }
-.appendix-refs .card { max-height: 420px; overflow-y: auto; }
+.appendix-figure .figure-frame { max-height: 360px; overflow: hidden; }
+.appendix-figure .figure-frame img { max-height: 340px; }
+.appendix-refs .card { max-height: 360px; overflow-y: auto; }
 .appendix-refs .card ul { margin-bottom: 0; }
+
+/* Appendix A grid: constrain total height and prevent column overflow */
+.appendix-grid { max-height: 380px; align-items: start !important; }
+.appendix-grid > div { max-height: 380px; overflow: hidden; }
+.appendix-grid .stack { max-height: 340px; overflow-y: auto; }

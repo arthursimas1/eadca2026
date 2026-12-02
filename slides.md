@@ -357,9 +357,9 @@ Invite networking researchers to help define the first workloads and challenge t
 
 # Research organization
 
-<div class="two-col-wide">
-  <div class="figure-frame" style="flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center;">
-    <img src="/images/research_organization.png" alt="Three-layer research organization" style="max-width: 100%; max-height: 380px; height: auto; object-fit: contain;">
+<div class="two-col-wide appendix-grid">
+  <div class="figure-frame appendix-figure" style="flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center;">
+    <img src="/images/research_organization.png" alt="Three-layer research organization" style="max-width: 100%; max-height: 340px; height: auto; object-fit: contain;">
   </div>
   <div style="flex: 1; min-width: 0;">
     <p class="lead">The three layers provide application context; they do not replace the experimental pipeline.</p>
