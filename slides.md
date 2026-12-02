@@ -128,7 +128,7 @@ I am not presenting a new model or claiming energy savings yet. The subject is t
 
 <div class="kicker">04 · Open research questions</div>
 
-# It is not just “put an SNN on a chip”
+# It is not just "put an SNN on a chip"
 
 <div class="three-col" style="margin-top:22px;">
   <div class="card">
@@ -358,10 +358,10 @@ Invite networking researchers to help define the first workloads and challenge t
 # Research organization
 
 <div class="two-col-wide">
-  <div class="figure-frame">
-    <img src="/images/research_organization.png" alt="Three-layer research organization">
+  <div class="figure-frame appendix-figure" style="flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center;">
+    <img src="/images/research_organization.png" alt="Three-layer research organization" style="max-width: 100%; max-height: 380px; height: auto; object-fit: contain;">
   </div>
-  <div>
+  <div style="flex: 1; min-width: 0;">
     <p class="lead">The three layers provide application context; they do not replace the experimental pipeline.</p>
     <div class="stack" style="margin-top:18px;">
       <div class="card card-teal"><strong>Bio-inspired AI Foundation</strong><p class="small">Open software-hardware testbeds.</p></div>
@@ -377,29 +377,29 @@ Invite networking researchers to help define the first workloads and challenge t
 
 # Selected sources
 
-<div class="two-col" style="margin-top:16px;">
+<div class="two-col appendix-refs" style="margin-top:16px;">
   <div class="card">
     <h3>Motivation and foundations</h3>
-    <ul>
+    <ul style="font-size: 0.68rem; line-height: 1.35;">
       <li>IEA. <em>Energy and AI</em>, 2025.</li>
       <li>EPE. <em>Anuário Estatístico de Energia Elétrica 2025</em>, base year 2024.</li>
-      <li>Horowitz. “Computing's Energy Problem,” ISSCC 2014.</li>
-      <li>Wulf & McKee. “Hitting the Memory Wall,” 1995.</li>
-      <li>Singh et al. “Near-Memory Computing,” 2019.</li>
-      <li>Schuman et al. “Opportunities for Neuromorphic Computing,” 2022.</li>
-      <li>Kanerva. “Hyperdimensional Computing,” 2009.</li>
+      <li>Horowitz. "Computing's Energy Problem," ISSCC 2014.</li>
+      <li>Wulf & McKee. "Hitting the Memory Wall," 1995.</li>
+      <li>Singh et al. "Near-Memory Computing," 2019.</li>
+      <li>Schuman et al. "Opportunities for Neuromorphic Computing," 2022.</li>
+      <li>Kanerva. "Hyperdimensional Computing," 2009.</li>
     </ul>
   </div>
   <div class="card">
     <h3>Platforms and ecosystem</h3>
-    <ul>
+    <ul style="font-size: 0.68rem; line-height: 1.35;">
       <li>BrainChip. <em>Akida Development Tools</em>.</li>
-      <li>Eshraghian et al. “Training Spiking Neural Networks Using Lessons From Deep Learning,” 2023.</li>
+      <li>Eshraghian et al. "Training Spiking Neural Networks Using Lessons From Deep Learning," 2023.</li>
       <li>Lava architecture documentation and archived repository.</li>
       <li>Intel PCN 827577-00. <em>Tofino End of Life</em>, 2024.</li>
-      <li>Carpegna et al. “Spiker+,” 2025.</li>
-      <li>Frenkel & Indiveri. “ReckOn,” ISSCC 2022.</li>
-      <li>Urgese et al. “The inNuCE Research Infrastructure,” 2026.</li>
+      <li>Carpegna et al. "Spiker+," 2025.</li>
+      <li>Frenkel & Indiveri. "ReckOn," ISSCC 2022.</li>
+      <li>Urgese et al. "The inNuCE Research Infrastructure," 2026.</li>
     </ul>
   </div>
 </div>
