@@ -10,7 +10,7 @@
     "export": "slidev export --format pdf"
   },
   "dependencies": {
-    "@slidev/cli": "patch:@slidev/cli@npm%3A53.1.0#~/.yarn/patches/@slidev-cli-npm-53.1.0-f0a803de81.patch",
+    "@slidev/cli": "53.1.0",
     "@slidev/theme-default": "0.25.0",
     "postcss": "8.5.34",
     "typescript": "6.0.3",
