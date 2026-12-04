@@ -10,6 +10,35 @@ mdc: true
 routerMode: hash
 ---
 
+<div class="disclaimer-slide" style="position: absolute; left: 0; right: 0; bottom: 0;padding:20px 10px;text-align:left;background: white;">
+  <h2 style="font-size:.9rem;font-weight:800;letter-spacing:-0.02em;margin-bottom:15px;color:var(--white)">ACKNOWLEDGMENTS &amp; DISCLAIMER</h2>
+
+  <div style="color:var(--white);">
+    <p style="line-height:1.2em;margin-bottom:0;font-size:.7rem;">
+      This work was supported by Ericsson Telecomunicações LTDA
+      <img src="/logos/ericsson.png" alt="Ericsson" style="display:inline-block;height:1.2em;vertical-align:top;">,
+      and by the São Paulo Research Foundation (FAPESP)
+      <img src="/logos/fapesp.png" alt="FAPESP" style="display:inline-block;height:1.2em;vertical-align:top;">,
+      grant 2025/03491-2, CPE SMARTNESS
+      <img src="/logos/smartness.png" alt="SMARTNESS" style="display:inline-block;height:1.2em;vertical-align:top;">.
+      This study was partially funded by CAPES, Brazil – Finance Code 001.
+    </p>
+    <p style="margin-bottom:0;font-size:.7rem;">
+      <b>This work has been performed within the framework of the FAPESP Engineering Research Center (ERC) Program under FAPESP grant agreement 2021/00199-8 (SMARTNESS).</b>
+    </p>
+    <p style="margin-top:0;font-size:.65rem;">
+      <i>The information in this document reflects the SMARTNESS ERC's view, but the partner institutions of SMARTNESS are not liable for any use that may be made of any of the information contained therein. The opinions, hypotheses and conclusions or recommendations expressed in this material are the responsibility of the author(s) and do not necessarily reflect FAPESP's vision or the other granting authorities. The views expressed are solely those of the authors and do not necessarily represent Ericsson's official standpoint.</i>
+    </p>
+  </div>
+
+  <div style="display:flex;justify-content:left;gap:10px;margin-top:10px;padding-top:10px;width:100%;max-width:1000px;">
+    <img src="/logos/unicamp_bw.png" alt="UNICAMP" style="height:40px;">
+    <img src="/logos/smartness_bw.png" alt="SMARTNESS" style="height:40px;">
+  </div>
+</div>
+
+---
+
 <style src="./style.css"></style>
 
 <div class="cover-slide" style="position:absolute;inset:0;padding:58px 64px;">
