@@ -91,22 +91,22 @@ I am not presenting a new model or claiming energy savings yet. The subject is t
 
 # Computation is only part of the energy cost
 
-<div class="three-col" style="margin-top:20px;">
-  <div class="card">
+<div class="two-col" style="margin-top:20px;">
+  <div class="card card-teal">
     <span class="tag tag-neutral">Step by step</span>
     <h3>Reduce the distance</h3>
     <p class="small">Cache hierarchies, near-memory processing and in-memory computing reduce different data-movement costs.</p>
   </div>
-  <div class="card card-teal">
+  <div class="card card-purple">
     <span class="tag tag-existing">Neuromorphic execution</span>
     <h3>Bring state and compute closer</h3>
     <p class="small">Dedicated architectures update neuron state when spikes arrive and place state near computation.</p>
   </div>
-  <div class="card card-purple">
+  <!--<div class="card card-purple">
     <span class="tag tag-proposed">Important distinction</span>
     <h3>Model ≠ implementation</h3>
     <p class="small">An SNN running on a GPU or FPGA may still store synaptic weights in separate memories.</p>
-  </div>
+  </div>-->
 </div>
 
 <div class="flow" style="margin-top:25px;">
@@ -141,7 +141,7 @@ I am not presenting a new model or claiming energy savings yet. The subject is t
     <h3>Hyperdimensional Computing</h3>
     <p>Long vectors and simple parallel operations, rather than an event-driven execution model.</p>
     <div class="pill-list" style="margin-top:14px;">
-      <span class="pill">Binding</span><span class="pill">Dimensionality</span><span class="pill">Numeric representation</span>
+      <span class="pill">Binding, Bundling, Permutation</span><span class="pill">Dimensionality</span><span class="pill">Numeric representation</span>
     </div>
   </div>
 </div>
@@ -157,7 +157,7 @@ I am not presenting a new model or claiming energy savings yet. The subject is t
 
 <div class="kicker">04 · Open research questions</div>
 
-# It is not just "put an SNN on a chip"
+# We cannot just "input the network telemetry on the SNN model"
 
 <div class="three-col" style="margin-top:22px;">
   <div class="card">
@@ -177,9 +177,9 @@ I am not presenting a new model or claiming energy savings yet. The subject is t
   </div>
 </div>
 
-<div class="card card-amber" style="margin-top:25px;">
+<!--<div class="card card-amber" style="margin-top:25px;">
   <strong>Networking constraint:</strong> a model that works on sampled traces may not remain suitable under sustained traffic.
-</div>
+</div>-->
 
 ---
 
@@ -225,17 +225,19 @@ I am not presenting a new model or claiming energy savings yet. The subject is t
 <div class="table-like" style="margin-top:16px;">
   <div class="th">Component</div><div class="th">Conventional ML</div><div class="th">Bio-inspired AI path</div>
   <div class="rowhead">Software</div><div>PyTorch · TensorFlow</div><div>snnTorch · HDC libraries · archived Lava</div>
-  <div class="rowhead">Hardware</div><div>Desktop → datacenter GPUs</div><div>Tang Nano 20K → Alveo U55C <span class="tag tag-proposed">envisioned</span></div>
-  <div class="rowhead">Encoding</div><div>Loaders · transforms</div><div>Telemetry → spikes / hypervectors <span class="tag tag-proposed">toolkit</span></div>
+  <div class="rowhead">Hardware</div><div>Desktop → datacenter GPUs</div><div>Tang Nano 20K → Alveo U55C</div>
+  <div class="rowhead">Encoding</div><div>Loaders · transforms</div><div>Telemetry → spikes / hypervectors</div>
   <div class="rowhead">Artifacts</div><div>Model zoos · recipes</div><div>Open designs, configurations and experiment recipes</div>
   <div class="rowhead">Access</div><div>Cloud · docs · tutorials</div><div>Documented, reproducible platform</div>
 </div>
 
+<!--
 <div style="margin-top:14px;">
   <span class="tag tag-existing">existing</span>
   <span class="tag tag-limited">restricted / partial</span>
   <span class="tag tag-proposed">envisioned in this project</span>
 </div>
+-->
 
 <p class="footnote">The goal is not to reproduce the scale of the conventional ML ecosystem, but to supply the components needed for networking experiments.</p>
 
@@ -265,9 +267,10 @@ I am not presenting a new model or claiming energy savings yet. The subject is t
 </div>
 
 <div class="card card-navy" style="margin-top:16px;padding:12px 18px;">
-  <strong>Baseline:</strong> NVIDIA L40S &nbsp;·&nbsp; <strong>Status:</strong> portability is an objective, not a demonstrated result.
+  <strong>Baseline:</strong> NVIDIA L40S <!--&nbsp;·&nbsp; <strong>Status:</strong> portability is an objective, not a demonstrated result.-->
 </div>
 
+<!--
 ---
 
 <div class="kicker">08 · Ecosystem position</div>
@@ -300,10 +303,10 @@ I am not presenting a new model or claiming energy savings yet. The subject is t
 <div class="card card-teal" style="margin-top:24px;">
   <strong>Our position:</strong> a networking-specific experimental path linking telemetry encoding, modular hardware and reproducible experiments.
 </div>
-
+-->
 ---
 
-<div class="kicker">09 · First experiment</div>
+<div class="kicker">08 · Experimentation workflow</div>
 
 # A workflow another researcher can repeat
 
@@ -330,11 +333,11 @@ I am not presenting a new model or claiming energy savings yet. The subject is t
   </div>
 </div>
 
-<p class="footnote">No benchmark numbers are claimed in this presentation.</p>
+<!--<p class="footnote">No benchmark numbers are claimed in this presentation.</p>-->
 
 ---
 
-<div class="kicker">10 · Impact and limits</div>
+<div class="kicker">09 · Impact and limits</div>
 
 # Impact depends on evidence
 
@@ -349,7 +352,7 @@ I am not presenting a new model or claiming energy savings yet. The subject is t
     </ul>
   </div>
   <div class="card card-amber">
-    <h3>What remains to demonstrate</h3>
+    <h3>What it means to networking</h3>
     <ul>
       <li>Energy benefits and lifecycle effects</li>
       <li>Sustained-rate suitability</li>
